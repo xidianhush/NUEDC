@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Rename resource &apos;iic/Core/Inc/oled.h&apos; to &apos;OLED.h&apos;" description="Rename resource &apos;oled.h&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="Core/Inc/oled.h" name="OLED.h" stamp="1728460074180" updateReferences="true"/>&#x0A;<refactoring comment="Rename resource &apos;iic/Core/Inc/oled.c&apos; to &apos;oled.h&apos;" description="Rename resource &apos;oled.c&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="Core/Inc/oled.c" name="oled.h" stamp="1728467886137" updateReferences="true"/>
+</session>

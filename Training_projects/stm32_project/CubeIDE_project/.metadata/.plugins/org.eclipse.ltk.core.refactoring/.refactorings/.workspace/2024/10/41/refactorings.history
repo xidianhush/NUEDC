@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Delete resource &apos;iic/Core/Inc/OLED.h&apos;" deleteContents="false" description="Delete resource &apos;iic/Core/Inc/OLED.h&apos;" element1="/iic/Core/Inc/OLED.h" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1728467793624"/>
+</session>

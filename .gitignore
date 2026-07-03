@@ -32,9 +32,9 @@ Release/
 *~
 
 # ===================== 固件库、学习资料、第三方模块（解决你之前报错） =====================
-Learning_resources/
-Training_projects/
-module_resources/
+Training_projects/nep_winter_train/
+Training_projects/stm32_project/学习资料/STM32学习资料/
+Module_resources/
 STM32F10x_StdPeriph_Lib*/
 STM32Cube_FW_*/
 

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Rename resource &apos;f407_DMA3/f407_light_up2.ioc&apos; to &apos;f407_DMA3ioc&apos;" description="Rename resource &apos;f407_light_up2.ioc&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="f407_light_up2.ioc" name="f407_DMA3ioc" stamp="1730895790908" updateReferences="true"/>&#x0A;<refactoring comment="Rename resource &apos;f407_DMA3/f407_DMA3ioc&apos; to &apos;f407_DMA3.ioc&apos;" description="Rename resource &apos;f407_DMA3ioc&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="f407_DMA3ioc" name="f407_DMA3.ioc" stamp="1730895813084" updateReferences="true"/>
+</session>

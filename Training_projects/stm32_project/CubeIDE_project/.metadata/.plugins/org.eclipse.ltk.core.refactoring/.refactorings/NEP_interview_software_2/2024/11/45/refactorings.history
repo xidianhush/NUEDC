@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;NEP_interview_software_2/f407_square_wave Debug.launch&apos; to &apos;NEP_interview_software_2 Debug.launch&apos;" description="Rename resource &apos;f407_square_wave Debug.launch&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="f407_square_wave Debug.launch" name="NEP_interview_software_2 Debug.launch" stamp="1731035976154" updateReferences="true"/>
+</session>

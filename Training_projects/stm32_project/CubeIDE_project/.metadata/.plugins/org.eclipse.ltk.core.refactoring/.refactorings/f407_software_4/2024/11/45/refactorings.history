@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;f407_software_4/f407_tjjc_uart_test.ioc&apos; to &apos;f407_software_4.ioc&apos;" description="Rename resource &apos;f407_tjjc_uart_test.ioc&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="f407_tjjc_uart_test.ioc" name="f407_software_4.ioc" stamp="1730885537527" updateReferences="true"/>
+</session>
