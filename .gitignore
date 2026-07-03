@@ -1,0 +1,71 @@
+# ===================== Keil MDK 编译垃圾 =====================
+Objects/
+Listings/
+Output/
+*.o
+*.crf
+*.d
+*.dep
+*.lnp
+*.hex
+*.bin
+*.axf
+*.elf
+*.map
+*.uvguix.*
+*.uvopt
+*.uvoptx
+*.scvd
+*.dbgconf
+JLinkLog.txt
+
+# ===================== VSCode / TrueStudio IDE配置 =====================
+.vscode/
+*.code-workspace
+.settings/
+Debug/
+Release/
+*.launch
+*.prefs
+.cproject
+.project
+*~
+
+# ===================== 固件库、学习资料、第三方模块（解决你之前报错） =====================
+Learning_resources/
+Training_projects/
+module_resources/
+STM32F10x_StdPeriph_Lib*/
+STM32Cube_FW_*/
+
+# ===================== 文档、压缩包、图片大文件 =====================
+*.doc
+*.docx
+*.pdf
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+*.zip
+*.rar
+*.7z
+*.tar.gz
+*.png
+*.jpg
+*.jpeg
+*.bmp
+
+# ===================== Windows系统垃圾、临时日志 =====================
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
+uart_log.txt
+debug_log.txt
+
+# ===================== 临时测试文件 =====================
+test_*.c
+temp_*.h
+
+# ===================== 大型学习资料 =====================
+Training_projects/nep_winter_train/
