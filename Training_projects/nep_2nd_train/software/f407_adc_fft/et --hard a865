@@ -1,0 +1,39 @@
+[33m03b1935[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m HEAD@{0}: reset: moving to 03b1
+[33m03b1935[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m HEAD@{1}: reset: moving to 03b1
+[33m162c5a5[m HEAD@{2}: reset: moving to 162c
+[33ma75b091[m HEAD@{3}: reset: moving to a75b
+[33ma75b091[m HEAD@{4}: reset: moving to a75b
+[33ma865754[m HEAD@{5}: commit: secceed in measuring f
+[33m51cbca5[m HEAD@{6}: reset: moving to 51cb
+[33ma75b091[m HEAD@{7}: reset: moving to a75b
+[33m51cbca5[m HEAD@{8}: commit: use "uint16_t adcConvertValue[adc_SIZE];" again
+[33m18de515[m HEAD@{9}: commit: use “uint16_t adcConvertValue[adc_SIZE];”
+[33m162c5a5[m HEAD@{10}: reset: moving to 162c
+[33ma75b091[m HEAD@{11}: reset: moving to a75b
+[33m162c5a5[m HEAD@{12}: reset: moving to 162c
+[33m162c5a5[m HEAD@{13}: reset: moving to 162c
+[33ma75b091[m HEAD@{14}: reset: moving to a75b
+[33m162c5a5[m HEAD@{15}: reset: moving to 162c
+[33m162c5a5[m HEAD@{16}: reset: moving to 162c
+[33m379af96[m HEAD@{17}: commit: made some changes making the second half of adcConvertValue not equal to zero
+[33ma75b091[m HEAD@{18}: reset: moving to a75b
+[33m162c5a5[m HEAD@{19}: reset: moving to 162c
+[33ma75b091[m HEAD@{20}: reset: moving to a75b
+[33m162c5a5[m HEAD@{21}: reset: moving to 162c
+[33ma75b091[m HEAD@{22}: reset: moving to a75b
+[33m03b1935[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m HEAD@{23}: reset: moving to 03b1
+[33ma75b091[m HEAD@{24}: reset: moving to a75b
+[33m162c5a5[m HEAD@{25}: reset: moving to 162c
+[33ma75b091[m HEAD@{26}: reset: moving to a75b
+[33m162c5a5[m HEAD@{27}: reset: moving to 162c
+[33m03b1935[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m HEAD@{28}: reset: moving to 03b1
+[33ma75b091[m HEAD@{29}: reset: moving to a75b
+[33m162c5a5[m HEAD@{30}: commit: 2f again
+[33ma75b091[m HEAD@{31}: reset: moving to a75b
+[33m07b3ba8[m HEAD@{32}: reset: moving to 07b3
+[33ma75b091[m HEAD@{33}: reset: moving to a75b
+[33m07b3ba8[m HEAD@{34}: commit: 2f again
+[33ma75b091[m HEAD@{35}: reset: moving to a75b
+[33m03b1935[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m HEAD@{36}: reset: moving to 03b1935
+[33ma75b091[m HEAD@{37}: commit: to print adcConvertValue
+[33m03b1935[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m HEAD@{38}: commit (initial): secceed in measuring 2f

@@ -1,0 +1,191 @@
+<html>
+<body>
+<pre>
+<h1>�Vision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ��Vision V5.24.2.0
+Copyright (C) 2017 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: �� ��, ����, LIC=FZLZX-H056A-8WS2S-LLF3P-GL92M-PVC9Q
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Essential  Version: 5.24.1
+Toolchain Path:  D:\keil5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 5 (build 528)
+Assembler:       Armasm.exe V5.06 update 5 (build 528)
+Linker/Locator:  ArmLink.exe V5.06 update 5 (build 528)
+Library Manager: ArmAr.exe V5.06 update 5 (build 528)
+Hex Converter:   FromElf.exe V5.06 update 5 (build 528)
+CPU DLL:         SARMCM3.DLL V5.24.1
+Dialog DLL:      DCM.DLL V1.16.0.0
+Target DLL:      STLink\ST-LINKIII-KEIL_SWO.dll V3.0.1.0
+Dialog DLL:      TCM.DLL V1.32.0.0
+ 
+<h2>Project:</h2>
+D:\what_i_am_doing\Competition\NUEDC\Training_projects\stm32_dsp_empty\MDK-ARM\stm32_dsp_empty.uvprojx
+Project File Date:  08/02/2025
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 5 (build 528)', folder: 'D:\keil5\ARM\ARMCC\Bin'
+Build target 'stm32_dsp_empty'
+assembling startup_stm32f407xx.s...
+compiling fpga.c...
+../Core/Inc/fpga.h(18): warning:  #1-D: last line of file ends without a newline
+  #endif // __FPGA_H__
+..\Core\Src\fpga.c: 1 warning, 0 errors
+compiling sampling.c...
+../Core/Inc/calculation.h(71): warning:  #1295-D: Deprecated declaration Calculate_and_Show_Vpp - give arg types
+  void Calculate_and_Show_Vpp();
+../Core/Inc/calculation.h(74): warning:  #1295-D: Deprecated declaration Calculate_Average - give arg types
+  float32_t Calculate_Average();
+../Core/Inc/calculation.h(81): warning:  #1295-D: Deprecated declaration Test_UTP_or_SFTP - give arg types
+  void Test_UTP_or_SFTP();
+../Core/Inc/calculation.h(84): warning:  #1295-D: Deprecated declaration CableType - give arg types
+  void CableType();
+../Core/Inc/calculation.h(87): warning:  #1295-D: Deprecated declaration Measure_Length - give arg types
+  void Measure_Length();
+../Core/Inc/calculation.h(93): warning:  #1-D: last line of file ends without a newline
+  #endif // __CALCULATION_H__ 
+..\Core\Src\sampling.c(41): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+          EquivalentPeriodNs = ((0.04) * (1 / correctedFreq[0]) ) * 1000000000;
+..\Core\Src\sampling.c: 7 warnings, 0 errors
+compiling spi.c...
+compiling serial.c...
+../Core/Inc/serial.h(18): warning:  #1-D: last line of file ends without a newline
+  #endif // __SERIAL_H__
+../Core/Inc/calculation.h(71): warning:  #1295-D: Deprecated declaration Calculate_and_Show_Vpp - give arg types
+  void Calculate_and_Show_Vpp();
+../Core/Inc/calculation.h(74): warning:  #1295-D: Deprecated declaration Calculate_Average - give arg types
+  float32_t Calculate_Average();
+../Core/Inc/calculation.h(81): warning:  #1295-D: Deprecated declaration Test_UTP_or_SFTP - give arg types
+  void Test_UTP_or_SFTP();
+../Core/Inc/calculation.h(84): warning:  #1295-D: Deprecated declaration CableType - give arg types
+  void CableType();
+../Core/Inc/calculation.h(87): warning:  #1295-D: Deprecated declaration Measure_Length - give arg types
+  void Measure_Length();
+../Core/Inc/calculation.h(93): warning:  #1-D: last line of file ends without a newline
+  #endif // __CALCULATION_H__ 
+..\Core\Src\serial.c(136): warning:  #1-D: last line of file ends without a newline
+  }
+..\Core\Src\serial.c: 8 warnings, 0 errors
+compiling adc.c...
+compiling ads.c...
+..\Core\Src\ads.c(220): warning:  #174-D: expression has no effect
+  	for (i;i<ADC_NUM;i++)
+..\Core\Src\ads.c(236): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+     Resistor =  U_O * 1000.0 / 150.0;
+..\Core\Src\ads.c(240): warning:  #1-D: last line of file ends without a newline
+  } 
+..\Core\Src\ads.c: 3 warnings, 0 errors
+compiling main.c...
+../Core/Inc/calculation.h(71): warning:  #1295-D: Deprecated declaration Calculate_and_Show_Vpp - give arg types
+  void Calculate_and_Show_Vpp();
+../Core/Inc/calculation.h(74): warning:  #1295-D: Deprecated declaration Calculate_Average - give arg types
+  float32_t Calculate_Average();
+../Core/Inc/calculation.h(81): warning:  #1295-D: Deprecated declaration Test_UTP_or_SFTP - give arg types
+  void Test_UTP_or_SFTP();
+../Core/Inc/calculation.h(84): warning:  #1295-D: Deprecated declaration CableType - give arg types
+  void CableType();
+../Core/Inc/calculation.h(87): warning:  #1295-D: Deprecated declaration Measure_Length - give arg types
+  void Measure_Length();
+../Core/Inc/calculation.h(93): warning:  #1-D: last line of file ends without a newline
+  #endif // __CALCULATION_H__ 
+../Core/Inc/serial.h(18): warning:  #1-D: last line of file ends without a newline
+  #endif // __SERIAL_H__
+../Core/Inc/fpga.h(18): warning:  #1-D: last line of file ends without a newline
+  #endif // __FPGA_H__
+../Core/Src/main.c: 8 warnings, 0 errors
+compiling gpio.c...
+compiling calculation.c...
+../Core/Inc/calculation.h(71): warning:  #1295-D: Deprecated declaration Calculate_and_Show_Vpp - give arg types
+  void Calculate_and_Show_Vpp();
+../Core/Inc/calculation.h(74): warning:  #1295-D: Deprecated declaration Calculate_Average - give arg types
+  float32_t Calculate_Average();
+../Core/Inc/calculation.h(81): warning:  #1295-D: Deprecated declaration Test_UTP_or_SFTP - give arg types
+  void Test_UTP_or_SFTP();
+../Core/Inc/calculation.h(84): warning:  #1295-D: Deprecated declaration CableType - give arg types
+  void CableType();
+../Core/Inc/calculation.h(87): warning:  #1295-D: Deprecated declaration Measure_Length - give arg types
+  void Measure_Length();
+../Core/Inc/calculation.h(93): warning:  #1-D: last line of file ends without a newline
+  #endif // __CALCULATION_H__ 
+..\Core\Src\calculation.c(86): warning:  #177-D: variable "window_gain_correction"  was declared but never referenced
+      const float32_t window_gain_correction = 2.0f; // 汉宁窗幅度补偿因子（1/0.5�?
+..\Core\Src\calculation.c(322): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+          signal[i] = signal[i] - (max + min) * 0.5;
+..\Core\Src\calculation.c(432): warning:  #550-D: variable "type"  was set but never used
+  	uint8_t type = 0;
+..\Core\Src\calculation.c(474): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	float U_rate = Read_ADC_Channel(
+IN1_ADDR, 1) * 1000.0; //AD8302输出电压值即为两路输入电压比，转换成毫伏
+..\Core\Src\calculation.c(478): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  		Loss = (U_rate - 915.0) / 30.0;  //减计算（经过校准，将900->915�?
+..\Core\Src\calculation.c(482): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  		Loss = (U_rate - 920.0) / 30.0;  //减计算（经过校准，将900->915�?
+..\Core\Src\calculation.c: 12 warnings, 0 errors
+compiling tim.c...
+compiling dac.c...
+compiling ad9959.c...
+compiling dma.c...
+compiling stm32f4xx_ll_adc.c...
+compiling stm32f4xx_hal_flash_ramfunc.c...
+compiling stm32f4xx_hal_msp.c...
+compiling stm32f4xx_hal_flash.c...
+compiling stm32f4xx_hal_rcc_ex.c...
+compiling usart.c...
+compiling stm32f4xx_hal_adc_ex.c...
+compiling stm32f4xx_it.c...
+../Core/Inc/calculation.h(71): warning:  #1295-D: Deprecated declaration Calculate_and_Show_Vpp - give arg types
+  void Calculate_and_Show_Vpp();
+../Core/Inc/calculation.h(74): warning:  #1295-D: Deprecated declaration Calculate_Average - give arg types
+  float32_t Calculate_Average();
+../Core/Inc/calculation.h(81): warning:  #1295-D: Deprecated declaration Test_UTP_or_SFTP - give arg types
+  void Test_UTP_or_SFTP();
+../Core/Inc/calculation.h(84): warning:  #1295-D: Deprecated declaration CableType - give arg types
+  void CableType();
+../Core/Inc/calculation.h(87): warning:  #1295-D: Deprecated declaration Measure_Length - give arg types
+  void Measure_Length();
+../Core/Inc/calculation.h(93): warning:  #1-D: last line of file ends without a newline
+  #endif // __CALCULATION_H__ 
+../Core/Src/stm32f4xx_it.c: 6 warnings, 0 errors
+compiling stm32f4xx_hal_rcc.c...
+compiling stm32f4xx_hal_adc.c...
+compiling stm32f4xx_hal_dma.c...
+compiling stm32f4xx_hal_flash_ex.c...
+compiling stm32f4xx_hal_dma_ex.c...
+compiling stm32f4xx_hal_gpio.c...
+compiling stm32f4xx_hal_pwr.c...
+compiling stm32f4xx_hal_pwr_ex.c...
+compiling stm32f4xx_hal_cortex.c...
+compiling stm32f4xx_hal.c...
+compiling stm32f4xx_hal_dac.c...
+compiling stm32f4xx_hal_exti.c...
+compiling stm32f4xx_hal_dac_ex.c...
+compiling stm32f4xx_hal_spi.c...
+compiling stm32f4xx_hal_tim.c...
+compiling system_stm32f4xx.c...
+compiling stm32f4xx_hal_tim_ex.c...
+compiling stm32f4xx_hal_uart.c...
+linking...
+Program Size: Code=19400 RO-data=456 RW-data=64 ZI-data=6280  
+FromELF: creating hex file...
+"stm32_dsp_empty\stm32_dsp_empty.axf" - 0 Error(s), 45 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                http://www.keil.com/pack/ARM.CMSIS.5.0.1.pack
+                ARM.CMSIS.5.0.1
+                CMSIS (Cortex Microcontroller Software Interface Standard)
+   * Component: CORE Version: 5.0.1
+
+<h2>Collection of Component include folders:</h2>
+  .\RTE\_stm32_dsp_empty
+  D:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE:5.0.1
+Build Time Elapsed:  00:06:39
+</pre>
+</body>
+</html>
